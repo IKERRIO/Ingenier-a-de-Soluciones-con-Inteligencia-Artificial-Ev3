@@ -1,0 +1,30 @@
+2026-06-26 00:27:50 | INFO     | [e63f579e] QUERY_START | task=comparison | query="Compara el APM y la latencia entre Professional y Bronze."
+2026-06-26 00:27:50 | DEBUG    | [e63f579e] PLAN_CREATED | type=comparison | steps=4 | ['Recuperar estadísticas de la primera liga mencionada', 'Recuperar estadísticas de la segunda liga mencionada', 'Comparar métricas y calcular diferencias porcentuales', 'Sintetizar conclusiones sobre las diferencias encontradas']
+2026-06-26 00:27:51 | DEBUG    | [e63f579e] FAISS_SEARCH | k_requested=3 | docs_found=3 | latency=373.3ms
+2026-06-26 00:27:51 | ERROR    | [e63f579e] QUERY_FAILED | total=0.0ms | error="Unauthorized"
+2026-06-26 00:27:52 | DEBUG    | [e63f579e] MEMORY_CP_UPDATE | history_len=2 | window_k=3
+2026-06-26 00:27:52 | ERROR    | [e63f579e] QUERY_FAILED | total=1370.7ms | error="Unauthorized"
+2026-06-26 00:27:52 | INFO     | [1c16a120] QUERY_START | task=stats_query | query="¿Cuántas horas practican los jugadores de liga Diamond?"
+2026-06-26 00:27:52 | DEBUG    | [1c16a120] PLAN_CREATED | type=stats_query | steps=3 | ['Identificar la liga de interés en la pregunta', 'Consultar estadísticas agregadas de esa liga', 'Interpretar los datos en contexto competitivo']
+2026-06-26 00:27:52 | DEBUG    | [1c16a120] FAISS_SEARCH | k_requested=3 | docs_found=3 | latency=10.0ms
+2026-06-26 00:27:52 | ERROR    | [1c16a120] QUERY_FAILED | total=0.0ms | error="Unauthorized"
+2026-06-26 00:27:52 | DEBUG    | [1c16a120] MEMORY_CP_UPDATE | history_len=4 | window_k=3
+2026-06-26 00:27:52 | ERROR    | [1c16a120] QUERY_FAILED | total=192.6ms | error="Unauthorized"
+2026-06-26 00:27:52 | INFO     | [34d34377] QUERY_START | task=recommendation | query="¿Qué métricas debo mejorar para subir de Gold a Platinum?"
+2026-06-26 00:27:52 | DEBUG    | [34d34377] PLAN_CREATED | type=recommendation | steps=4 | ['Identificar la liga actual del jugador', 'Calcular brecha de métricas con la liga siguiente', 'Generar recomendaciones priorizadas por impacto', 'Proporcionar plan de acción concreto y medible']
+2026-06-26 00:27:52 | DEBUG    | [34d34377] FAISS_SEARCH | k_requested=3 | docs_found=3 | latency=6.9ms
+2026-06-26 00:27:52 | ERROR    | [34d34377] QUERY_FAILED | total=0.0ms | error="Unauthorized"
+2026-06-26 00:27:52 | DEBUG    | [34d34377] MEMORY_CP_UPDATE | history_len=6 | window_k=3
+2026-06-26 00:27:52 | ERROR    | [34d34377] QUERY_FAILED | total=192.2ms | error="Unauthorized"
+2026-06-26 00:27:52 | INFO     | [940f0be3] QUERY_START | task=stats_query | query="En base a lo anterior, ¿cuánto tiempo tomaría con 15 horas semanales?"
+2026-06-26 00:27:52 | DEBUG    | [940f0be3] PLAN_CREATED | type=stats_query | steps=3 | ['Identificar la liga de interés en la pregunta', 'Consultar estadísticas agregadas de esa liga', 'Interpretar los datos en contexto competitivo']
+2026-06-26 00:27:52 | DEBUG    | [940f0be3] FAISS_SEARCH | k_requested=3 | docs_found=3 | latency=8.1ms
+2026-06-26 00:27:52 | ERROR    | [940f0be3] QUERY_FAILED | total=0.0ms | error="Unauthorized"
+2026-06-26 00:27:52 | DEBUG    | [940f0be3] MEMORY_CP_UPDATE | history_len=8 | window_k=3
+2026-06-26 00:27:52 | ERROR    | [940f0be3] QUERY_FAILED | total=191.1ms | error="Unauthorized"
+2026-06-26 00:27:52 | INFO     | [b8c26e03] QUERY_START | task=external | query="¿Qué dice la literatura científica sobre APM en StarCraft II?"
+2026-06-26 00:27:52 | DEBUG    | [b8c26e03] PLAN_CREATED | type=external | steps=3 | ['Formular términos de búsqueda para arXiv', 'Consultar API arXiv para papers relevantes', 'Sintetizar hallazgos científicos con datos del dataset']
+2026-06-26 00:27:52 | DEBUG    | [b8c26e03] FAISS_SEARCH | k_requested=3 | docs_found=3 | latency=7.2ms
+2026-06-26 00:27:53 | ERROR    | [b8c26e03] QUERY_FAILED | total=0.0ms | error="Unauthorized"
+2026-06-26 00:27:53 | DEBUG    | [b8c26e03] MEMORY_CP_UPDATE | history_len=10 | window_k=3
+2026-06-26 00:27:53 | ERROR    | [b8c26e03] QUERY_FAILED | total=192.3ms | error="Unauthorized"

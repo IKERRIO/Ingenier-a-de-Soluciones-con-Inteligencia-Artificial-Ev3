@@ -1,0 +1,47 @@
+[
+  {
+    "question": "Compara el APM y la latencia entre Professional y Bronze.",
+    "answer": "⚠️ Error en el agente: Unauthorized",
+    "trace_id": "e63f579e",
+    "latency_ms": 1370.73,
+    "tools_used": [],
+    "task_type": "comparison",
+    "success": false
+  },
+  {
+    "question": "¿Cuántas horas practican los jugadores de liga Diamond?",
+    "answer": "⚠️ Error en el agente: Unauthorized",
+    "trace_id": "1c16a120",
+    "latency_ms": 192.61,
+    "tools_used": [],
+    "task_type": "stats_query",
+    "success": false
+  },
+  {
+    "question": "¿Qué métricas debo mejorar para subir de Gold a Platinum?",
+    "answer": "⚠️ Error en el agente: Unauthorized",
+    "trace_id": "34d34377",
+    "latency_ms": 192.19,
+    "tools_used": [],
+    "task_type": "recommendation",
+    "success": false
+  },
+  {
+    "question": "En base a lo anterior, ¿cuánto tiempo tomaría con 15 horas semanales?",
+    "answer": "⚠️ Error en el agente: Unauthorized",
+    "trace_id": "940f0be3",
+    "latency_ms": 191.07,
+    "tools_used": [],
+    "task_type": "stats_query",
+    "success": false
+  },
+  {
+    "question": "¿Qué dice la literatura científica sobre APM en StarCraft II?",
+    "answer": "⚠️ Error en el agente: Unauthorized",
+    "trace_id": "b8c26e03",
+    "latency_ms": 192.31,
+    "tools_used": [],
+    "task_type": "external",
+    "success": false
+  }
+]
